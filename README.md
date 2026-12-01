@@ -1,16 +1,20 @@
-## Hi there 👋
+# Ahmed Yasser Elmohamady
 
-<!--
-**Ahmedyaser20/ahmedyaser20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Instrumentation & Control Engineer** · Alexandria, Egypt
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Instrumentation and control engineer at Petromaint (ETHYDCO site), working on end-to-end control valve maintenance: body, trim (plug/seat/stem), actuator, linkage and feedback assembly, positioner and seals. Field instrumentation troubleshooting, loop verification and PLC/HMI work alongside it.
+
+## Focus
+
+- Control valves, actuators and smart positioners (Emerson TREX, HART Communicator)
+- Field instruments, loop checks and 4-20 mA signal troubleshooting
+- PLC and HMI: Siemens TIA Portal, ladder logic, WinCC, PLCSIM
+- Whole-plant instrumentation and control
+
+## Contact
+
+- Email: ahmedyaser45020@gmail.com
+- LinkedIn: https://linkedin.com/in/ahmedyasserelmohamdy
+- GitHub: https://github.com/Ahmedyaser20
